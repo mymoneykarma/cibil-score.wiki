@@ -1,8 +1,8 @@
 # About CIBIL Score
 
-Credit Information Bureau India Limited (CIBIL) was incorporated in 2000 as well as its aim is always to fulfill the need of credit granting institutions for comprehensive credit information by collecting, collating and credit that is disseminating pertaining to both commercial and consumer borrowers, to a closed user number of Members. Data sharing is founded on the Principle of Reciprocity, which means that only Members who possess submitted almost all their credit data, may access Credit Information Reports from CIBIL.
+CIBIL was incorporated in 2000 as well as its aim is always to fulfill the need of credit granting institutions for comprehensive credit information by collecting, collating and credit that is disseminating pertaining to both commercial and consumer borrowers, to a closed user number of Members. Data sharing is founded on the Principle of Reciprocity, which means that only Members who possess submitted almost all their credit data, may access Credit Information Reports from CIBIL.
 
-The CIBIL Score is India’s first generic score and has transformed into the most trusted indicator for prudent decision making by credit grantors. With the CIBIL Score, the credit grantor can effectively predict the chances of an applicant getting more than 91 days delinquent on one or more credit facilities over the subsequent 12 months.
+The CIBIL Score is India’s first generic score and has transformed into the most trusted indicator for prudent decision making by credit grantors,credit grantor can effectively predict the chances of an applicant getting more than 91 days delinquent on one or more credit facilities over the subsequent 12 months.
 
 Mymoneykarma.com counselors recommend that all individuals obtain a duplicate of these credit report to view your CIBIL score. Reviewing and understanding your credit report.
 
