@@ -6,13 +6,6 @@ The CIBIL Score is India’s first generic score and has transformed into the mo
 
 Mymoneykarma.com counselors recommend that all individuals obtain a duplicate of these credit report to view your CIBIL score. Reviewing and understanding your credit report.
 
-## CIBIL Score and credit Score Related Articles
-
-[6 Factors that affect your CIBIL Score](https://www.mymoneykarma.com/blog/6-factors-affect-cibil-score/)
-[What is a CIBIL report and what does it contain](https://www.mymoneykarma.com/blog/what-is-cibil-report/)
-[5 Effective ways to improve your Credit Score](https://www.mymoneykarma.com/blog/5-effective-ways-improve-credit-score/)
-
-[Free cibil score Online](https://www.mymoneykarma.com/how-to-check-cibil-credit-score.html)
 
 The RBI has mandated that credit reporting agencies like CIBIL should provide one credit that is free in a year for an individual.
 
@@ -38,3 +31,10 @@ You can easily get a CIBIL score or a CIBIL report free of charge once and as ma
 
 The first step in evaluating you're present financial or credit health is credit health analysis. Our credit health analysis tool assesses your credit report and pops up with a detailed credit health report. As an element of the assessment, we also highlight issues that are specific your credit health insurance and therefore the power to borrow. Mymoneykarma.com also provides execution support for resolving credit report issues and disputes.
 
+## CIBIL Score and credit Score Related Articles
+
+[6 Factors that affect your CIBIL Score](https://www.mymoneykarma.com/blog/6-factors-affect-cibil-score/)
+[What is a CIBIL report and what does it contain](https://www.mymoneykarma.com/blog/what-is-cibil-report/)
+[5 Effective ways to improve your Credit Score](https://www.mymoneykarma.com/blog/5-effective-ways-improve-credit-score/)
+
+[Free cibil score Online](https://www.mymoneykarma.com/how-to-check-cibil-credit-score.html)
