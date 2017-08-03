@@ -1,3 +1,16 @@
+# About CIBIL Score
+
+Credit Information Bureau India Limited (CIBIL) was incorporated in 2000 as well as its aim is always to fulfill the need of credit granting institutions for comprehensive credit information by collecting, collating and credit that is disseminating pertaining to both commercial and consumer borrowers, to a closed user number of Members. Data sharing is founded on the Principle of Reciprocity, which means that only Members who possess submitted almost all their credit data, may access Credit Information Reports from CIBIL.
+
+The CIBIL Score is India’s first generic score and has transformed into the most trusted indicator for prudent decision making by credit grantors. With the CIBIL Score, the credit grantor can effectively predict the chances of an applicant getting more than 91 days delinquent on one or more credit facilities over the subsequent 12 months.
+
+Mymoneykarma.com counselors recommend that all individuals obtain a duplicate of these credit report to view your CIBIL score. Reviewing and understanding your credit report.
+
+## CIBIL Score and credit Score Related Articles
+
+[6 Factors that affect your CIBIL Score](https://www.mymoneykarma.com/blog/6-factors-affect-cibil-score/)
+[What is a CIBIL report and what does it contain](https://www.mymoneykarma.com/blog/what-is-cibil-report/)
+[5 Effective ways to improve your Credit Score](https://www.mymoneykarma.com/blog/5-effective-ways-improve-credit-score/)
 
 [Free cibil score Online](https://www.mymoneykarma.com/how-to-check-cibil-credit-score.html)
 
@@ -24,14 +37,4 @@ You can easily get a CIBIL score or a CIBIL report free of charge once and as ma
 ## Free Credit Health Check
 
 The first step in evaluating you're present financial or credit health is credit health analysis. Our credit health analysis tool assesses your credit report and pops up with a detailed credit health report. As an element of the assessment, we also highlight issues that are specific your credit health insurance and therefore the power to borrow. Mymoneykarma.com also provides execution support for resolving credit report issues and disputes.
-
-## About CIBIL Score
-
-Credit Information Bureau India Limited (CIBIL) was incorporated in 2000 as well as its aim is always to fulfill the need of credit granting institutions for comprehensive credit information by collecting, collating and credit that is disseminating pertaining to both commercial and consumer borrowers, to a closed user number of Members. Data sharing is founded on the Principle of Reciprocity, which means that only Members who possess submitted almost all their credit data, may access Credit Information Reports from CIBIL.
-
-The CIBIL Score is India’s first generic score and has transformed into the most trusted indicator for prudent decision making by credit grantors. With the CIBIL Score, the credit grantor can effectively predict the chances of an applicant getting more than 91 days delinquent on one or more credit facilities over the subsequent 12 months.
-
-Mymoneykarma.com counselors recommend that all individuals obtain a duplicate of these credit report to view your CIBIL score. Reviewing and understanding your credit report, CIBIL Score and creCIBIL Score Related Articles
-
-
 
